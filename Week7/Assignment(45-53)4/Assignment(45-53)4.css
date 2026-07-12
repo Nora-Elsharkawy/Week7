@@ -1,0 +1,41 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+    background-color: #eee;
+    padding: 20px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction:column;
+    justify-content: space-between;
+
+}
+
+.parent div {
+    background-color: #009688;
+    color: white;
+   display: flex;
+   text-align: center;
+  
+}
+
+.one {
+    width: 40px;
+    height: 100px;
+    align-self: flex-end;
+}
+.two {
+    width: 400px;
+    height: 100px;
+    align-self: flex-start;
+}
+.three {
+    width: 40px;
+    height: 100px;
+    align-self: flex-end;
+}

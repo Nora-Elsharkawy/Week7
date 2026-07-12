@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.grid {
+    background-color: #ddd;
+    padding: 20px;
+    width: 800px;
+    height: 400px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    align-content: space-between;
+    gap: 10px;
+}
+
+
+.grid div {
+    background-color: #E91E63;
+    color: white;
+    padding: 2px;
+    font-weight: bold;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+}

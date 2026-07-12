@@ -1,0 +1,73 @@
+:root {
+    --color: black;
+    --main-bg: #eee;
+    --child-bg: #DDDDDD;
+    --m-padding: 15px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: var(--color);
+}
+
+.page {
+    width: 800px;
+    background-color: var(--main-bg, #eee);
+    padding: var(--m-padding, 20px);
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.header .logo {
+    background-color: var(--child-bg, grey);
+    padding: var(--m-padding, 20px);
+    flex: 1;
+}
+
+.header .links {
+    background-color: var(--child-bg, grey);
+    padding: var(--m-padding, 20px);
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    flex: 8;
+    gap: 15px;
+}
+
+
+.main-area {
+    display: flex;
+    height: 400px;
+    gap: 15px;
+}
+
+.main-area .content {
+    flex: 3;
+    background-color: var(--child-bg, grey);
+    padding: var(--m-padding, 20px);
+}
+
+.main-area .sidebar {
+    flex: 1;
+    background-color: var(--child-bg, grey);
+    padding: var(--m-padding, 20px);
+}
+
+.footer {
+    background-color: var(--child-bg, grey);
+    padding: var(--m-padding, 20px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

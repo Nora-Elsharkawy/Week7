@@ -1,0 +1,18 @@
+:root {
+  --mainColor: #009688;
+  --mainPadding: 10px;
+}
+/*first*/
+/*div {
+  color:var(--mainColor,black);
+  border:3px solid var(--mainColor,black);
+  padding: var(--mainPadding,15px);
+  margin: 10px;
+}*/
+/*second with full back*/
+div {
+  color:var(--mainColor,black);
+  border:3px solid var(--mainColor,black);
+  padding: var(--mainPadding,15px);
+  margin: 10px;
+}

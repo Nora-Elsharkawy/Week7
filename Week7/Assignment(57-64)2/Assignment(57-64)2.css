@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.layout {
+    height: 100vh;
+    margin: auto;
+    background-color: #eee;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 50px auto 50px;
+    grid-template-areas: "Header Header Header "
+        "Section Section  Aside"
+        "Footer Footer Footer ";
+}
+
+.layout div {
+    background-color: brown;
+    color: white;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+header {
+    grid-area: Header;
+    background-color: #03A9F4;
+    color: white;
+}
+
+header::before {
+    content: "Hedear";
+}
+
+section {
+    grid-area: Section;
+    background-color: #FF5722;
+    color: white;
+}
+
+section::before {
+    content: "Section";
+}
+
+aside {
+    grid-area: Aside;
+    background-color: #607D8B;
+    color: white;
+}
+
+aside::before {
+    content: "Aside";
+}
+
+footer {
+    grid-area: Footer;
+    background-color: #009688;
+    color: white;
+}
+
+footer::before {
+    content: "Footer";
+}

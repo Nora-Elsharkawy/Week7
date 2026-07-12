@@ -1,0 +1,40 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.parent{
+    width:550px;
+    height: 200px;
+    margin:50px auto;
+    padding:10px;
+    background:#eee;
+    text-align:center;
+    position:relative;
+    top:0;
+    transition:0.5s;
+}
+
+.child{
+    width:500px;
+    margin:20px auto 0;
+    padding:10px;
+    background:#ddd;
+    position:relative;
+    top:0;
+    transition:0.5s;
+}
+
+.parent:hover{
+    top:-20px;
+}
+
+.parent:hover .child{
+    top:40px;
+    transition-delay:0.5s;
+}
+
+.parent .child{
+    transition-delay:0.5s;
+}

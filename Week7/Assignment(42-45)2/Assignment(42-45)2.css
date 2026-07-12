@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div {
+    width: 400px;
+    margin: 50px auto;
+    background-color: #eee !important;
+    color: black !important;
+    font-size: 0 !important;
+    border: none !important;
+    text-align: center;
+    font-weight: bold;
+}
+div::after{
+    content: "Elzero";
+    font-size: 20px;
+}

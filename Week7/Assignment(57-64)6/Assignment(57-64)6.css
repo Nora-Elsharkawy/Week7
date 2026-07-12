@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grid {
+    background-color: #eee;
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: minmax(200px, auto);
+    gap: 10px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    position: relative;
+}
+
+.card::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-image: linear-gradient(to right, #FF3D00);
+
+}
+
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.card .title {
+    display: block;
+    color: #868585;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.card .main-text {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.card .sub-text {
+    font-size: 14px;
+    color: #404040;
+}
+
+.shady,
+.mahmoud,
+.i-sayed {
+    background-color: black;
+}
+
+.shady h3,
+.mahmoud h3,
+.i-sayed h3,
+.shady .main-text,
+.mahmoud .main-text,
+.i-sayed .main-text {
+    color: white;
+}
+
+.shady .title,
+.mahmoud .title,
+.i-sayed .title {
+    color: #bbb;
+}
+
+.shady .sub-text,
+.mahmoud .sub-text,
+.i-sayed .sub-text {
+    color: #ddd;
+}
+
+.osama {
+    grid-column: 1 / span 2;
+    grid-row: 1;
+}
+
+.ahmed {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+.shady {
+    grid-row: 1 / span 3;
+}
+
+.m-ibrahim {
+    grid-row: 2 / span 2;
+}
+
+.mahmoud {
+    grid-column: 2 / span 2;
+}
+
+.ezz {
+    grid-column: 2 / span 2;
+}

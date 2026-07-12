@@ -1,0 +1,50 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    width: 600px;
+    height: 300px;
+    background-color: #eee;
+    padding: 10px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.parent div {
+    width: 90px;
+    height: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: space-between;
+    color: white;
+}
+
+.one {
+    background-color: #FF9800;
+    align-self: flex-start;
+    order: 2;
+}
+
+.two {
+    background-color: #8BC34A;
+    align-self: flex-end;
+    order: 3;
+}
+
+.three {
+    background-color: #795548;
+    align-self: flex-start;
+    order: 4;
+}
+
+.four {
+    background-color: #673AB7;
+    align-self: flex-end;
+    order: 1;
+}
